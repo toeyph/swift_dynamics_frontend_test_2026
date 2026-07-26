@@ -1,5 +1,4 @@
 import * as React from 'react'
-import { GalleryVerticalEnd } from 'lucide-react'
 
 import { Link } from '@tanstack/react-router'
 import type { ToOptions } from '@tanstack/react-router'
@@ -16,7 +15,7 @@ import {
   SidebarMenuSubButton,
   SidebarMenuSubItem,
   SidebarRail,
-} from '@/components/ui/sidebar'
+} from '#/components/ui/sidebar'
 
 const data: {
   navMain: {
